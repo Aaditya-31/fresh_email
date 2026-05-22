@@ -1,0 +1,19 @@
+# Environment variables (Sensitive keys)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary files & logs
+daily_digest.txt
+*.log
+
+# Streamlit config / cache
+.streamlit/
+
+# OS specific files
+.DS_Store
+Thumbs.db
